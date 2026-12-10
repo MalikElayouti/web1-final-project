@@ -70,3 +70,15 @@ nav li:last-child {
     color: #c78c06;
     font-weight: bold;
 }
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    width: 100%
+}
+
+.topnav input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+}
