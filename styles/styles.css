@@ -199,3 +199,147 @@ h3 {
     border-left-color: white;
 }
 
+/*Marketing*/
+
+.Marketing {
+    background-color:#ffe6ac;
+    margin: 15px;
+    padding: 15px;
+}
+
+.Marketing img {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.Marketing button {
+    Display: flex;
+    background-color: #222;
+    gap: 10px;
+    color: white;
+    border: none;
+    padding: 35px;
+    font-size: 25px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.Marketing .triangle-right {
+    border-left-color: white;
+}
+
+
+/*Video Production*/
+
+.Video {
+    background-color:#ffe6ac;
+    margin: 15px;
+    padding: 15px;
+}
+
+.Video img {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.Video button {
+    Display: flex;
+    background-color: #222;
+    gap: 10px;
+    color: white;
+    border: none;
+    padding: 35px;
+    font-size: 25px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.Video .triangle-right {
+    border-left-color: white;
+}
+
+/*Web Development*/
+
+.Web {
+    background-color:#ffe6ac;
+    margin: 15px;
+    padding: 15px;
+}
+
+.Web img {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.Web button {
+    Display: flex;
+    background-color: #222;
+    gap: 10px;
+    color: white;
+    border: none;
+    padding: 35px;
+    font-size: 25px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.Web .triangle-right {
+    border-left-color: white;
+}
+
+/*Print*/
+
+.Print {
+    background-color:#ffe6ac;
+    margin: 15px;
+    padding: 15px;
+}
+
+.Print img {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.Print button {
+    Display: flex;
+    background-color: #222;
+    gap: 10px;
+    color: white;
+    border: none;
+    padding: 35px;
+    font-size: 25px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.Print .triangle-right {
+    border-left-color: white;
+}
