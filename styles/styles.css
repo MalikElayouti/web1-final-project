@@ -359,3 +359,19 @@ h3 {
     font-weight: bold;
     padding: 25px;
 }
+
+.Vision button {
+   Display: flex;
+   background-color: indigo;
+   gap: 10px;
+   color: white;
+   border: none;
+   padding: 35px;
+   font-size: 25px;
+   align-items: center;
+}
+
+
+.Vision .triangle-right {
+   border-left-color: white;
+}
