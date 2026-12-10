@@ -102,3 +102,29 @@ WELCOME TO THREE STAR MEDIA
     color: white;
     padding: 50px;
 }
+
+.square h1 {
+    font-size: 75px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.banner button {
+    display: flex;
+    background-color: #c78c06;
+    gap: 10px;
+    color:#222;
+    border: none;
+    padding: 35px;
+    font-size: 25px;
+    align-items: center;
+}
+
+.triangle-right {
+    display: block;
+    width: 0;
+    height: 0;
+    border-top: 15px solid transparent;
+    border-left: 15px solid #222;
+    border-bottom: 15px solid transparent;
+}
