@@ -128,3 +128,30 @@ WELCOME TO THREE STAR MEDIA
     border-left: 15px solid #222;
     border-bottom: 15px solid transparent;
 }
+
+/*The triangle button was from https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right*/
+
+
+/*********************
+ABOUT US
+
+
+This section will be for the about us section. First had to update the html to make the about. Used that to change the color of the background and the padding, used about img to make the image it's proper
+placement, used the h2 to help make the fonts better.
+**********************/
+
+.about {
+    background-color: #ffe6ac;
+    padding: 15px;
+}
+
+.about img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 60px;
+    font-weight: bold;
+}
