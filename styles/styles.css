@@ -155,3 +155,25 @@ h2 {
     font-size: 60px;
     font-weight: bold;
 }
+
+/************************
+OUR SERVICES
+
+Similar to the html, here is where we add everything for the 5 articles, adding the yellow background, buttons, and making the image larger. To do all this, I mainly needed to seperate everything in their own bullets and tags.
+************************/
+
+
+/*Digital Transformations*/
+
+.Digital {
+    background-color:#ffe6ac;
+    margin: 15px;
+    padding: 15px;
+}
+
+.Digital img {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
