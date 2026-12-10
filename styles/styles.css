@@ -32,7 +32,7 @@ footer, header, hgroup, menu, nav, section {
 /**********************
     TOP OF WEBSITE + SEARCH BAR
 
-    Here is where everything will be added for the top of the page.
+    Here is where everything will be added for the top of the page. The header has been changed by changing the color, moving the text around, as well as the icon.
 **********************/
 
 * {
@@ -48,4 +48,25 @@ header {
     background-color: #222;
     padding: 1rem;
     text-align: center;
+}
+
+header img {
+    display: block;
+    width: 100px;
+    height: auto;
+    background: #c78c06;
+    padding: 1rem calc(100% - 115px) 16px 16px;
+    box-sizing: content-box;
+    
+}
+
+nav li {
+    color: #c78c06;
+    padding: 0.75rem;
+}
+
+nav li:last-child {
+    background: #222;
+    color: #c78c06;
+    font-weight: bold;
 }
