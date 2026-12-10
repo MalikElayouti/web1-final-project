@@ -191,7 +191,6 @@ h3 {
     border: none;
     padding: 35px;
     font-size: 25px;
-    font-weight: bold;
     align-items: center;
 }
 
@@ -227,7 +226,6 @@ h3 {
     border: none;
     padding: 35px;
     font-size: 25px;
-    font-weight: bold;
     align-items: center;
 }
 
@@ -264,7 +262,6 @@ h3 {
     border: none;
     padding: 35px;
     font-size: 25px;
-    font-weight: bold;
     align-items: center;
 }
 
@@ -300,7 +297,6 @@ h3 {
     border: none;
     padding: 35px;
     font-size: 25px;
-    font-weight: bold;
     align-items: center;
 }
 
@@ -336,10 +332,30 @@ h3 {
     border: none;
     padding: 35px;
     font-size: 25px;
-    font-weight: bold;
     align-items: center;
 }
 
 .Print .triangle-right {
     border-left-color: white;
+}
+
+/**************************
+          OUR VISION
+
+          Similar to the banner almost, execept without the transparent square. Mainly all steps here are the same as the banner.
+***************************/
+
+
+.Vision {
+    background-image: url('../images/vision.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 50px;
+}
+
+.Vision h2 {
+    font-size: 50px;
+    font-weight: bold;
+    padding: 25px;
 }
