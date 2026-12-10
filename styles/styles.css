@@ -177,3 +177,25 @@ Similar to the html, here is where we add everything for the 5 articles, adding 
     display: block;
     margin-bottom: 15px;
 }
+
+h3 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.Digital button {
+    Display: flex;
+    background-color: #222;
+    gap: 10px;
+    color: white;
+    border: none;
+    padding: 35px;
+    font-size: 25px;
+    font-weight: bold;
+    align-items: center;
+}
+
+.Digital .triangle-right {
+    border-left-color: white;
+}
+
