@@ -83,6 +83,14 @@ ul {
     border: none;
 }
 
+ .topnav button {
+   background-color: #222;
+   color: #c78c06;
+   padding: 10px 30px;
+   font-size: 30px;
+}
+
+
 /*********************
 WELCOME TO THREE STAR MEDIA
 
@@ -380,7 +388,7 @@ h3 {
 /***********************
        OUR TEAM
 
-       
+For this section, mainly to make sure that the images are larger, and that the text line is orange using <hr>. The method is similar to the other sections.
 ************************/
 
 /*Jon*/
@@ -442,3 +450,4 @@ h4 {
     font-size: 15px;
     font-weight: bold;
 }
+
