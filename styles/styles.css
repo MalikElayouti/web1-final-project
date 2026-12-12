@@ -487,3 +487,29 @@ button {
 }
 
 /* Helps properly create the button kinda similar to the magnifying glass*/
+
+/*************************
+       HOURS OF OPERATION
+
+       This section will help build the operation table. Border-collapse and the table helps seperates the text, th helps make the top colored, moving the text to the left using the td, and both th and td
+       helps make the text box.
+**************************/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: center;
+    background-color: #ffe6ac;
+}
+
+td {
+    text-align: left;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #222;
+}
