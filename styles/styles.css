@@ -451,3 +451,39 @@ h4 {
     font-weight: bold;
 }
 
+/*********************
+    CONNECT WITH US
+
+    This is where the last part webpage will be done. The first section is in a way similar to the top of the page, only different methods were used.
+*********************/
+
+.wrapper input {
+    width: 100%;
+    height: 40px;
+    padding: 1rem;
+    margin: 15px;
+    border: 1px solid #222;
+    box-sizing: border-box;
+}
+
+/* Help properly builds the foundation and length of the text box*/
+
+.wrapper textarea {
+    width: 100%;
+    height: 200px;
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid #222;
+    box-sizing: border-box;
+}
+
+/* Help properly builds the foundation of the message board*/
+
+button {
+   display: flex;
+   background-color:#222;
+   color:#c78c06;
+   padding: 10px 20px;
+}
+
+/* Helps properly create the button kinda similar to the magnifying glass*/
