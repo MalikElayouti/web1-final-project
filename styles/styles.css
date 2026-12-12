@@ -513,3 +513,27 @@ th, td {
     padding: 12px;
     border: 1px solid #222;
 }
+
+/*********************
+      LOCATION
+
+      Iframe will help make the map bigger
+*********************/
+
+iframe {
+    width: 100%;
+    height: 600px;
+}
+
+/******************
+    COPYRIGHT
+******************/
+
+footer {
+    background-color: #222;
+    color:#c78c06;
+}
+
+a {
+    color:#c78c06;
+}
