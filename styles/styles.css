@@ -34,7 +34,6 @@ footer, header, hgroup, menu, nav, section {
 
     Here is where everything will be added for the top of the page. The header has been changed by changing the color, moving the text around, as well as the icon, as well as the search bar.
 **********************/
-
 * {
     box-sizing: border-box;
 }
@@ -44,26 +43,37 @@ font-family: "Open Sans", sans-serif;
 line-height: 1.6;
 }
 
+/*
+Sets the font up for the whole page*/
+
 header {
     background-color: #222;
     padding: 1rem;
     text-align: center;
+    justify-content: center;
 }
+
+/*The padding and the color will help set up the top of the page*/
 
 header img {
     display: block;
     width: 100px;
     height: auto;
     background: #c78c06;
-    padding: 1rem calc(100% - 115px) 16px 16px;
+    justify-content: center;
+    padding: 1rem calc(100% - 110px) 16px 16px;
     box-sizing: content-box;
     
 }
+
+/*The header img will help set up the top icon, extending it to the end of the page, and making it fit within the header*/
 
 nav li {
     color: #c78c06;
     padding: 0.75rem;
 }
+
+/*The padding will help extend the page of the header at the bottom, and will help colour the fonts*/
 
 nav li:last-child {
     background: #222;
@@ -71,31 +81,41 @@ nav li:last-child {
     font-weight: bold;
 }
 
+/*Helps colour the rest of the page, and will make the fonts bold.*/
+
 ul {
     list-style-type: none;
     padding: 0;
     width: 100%
 }
 
+/*The width will remove the bulleton points*/
+
 .topnav input {
-    width: 100%;
-    padding: 15px;
+    width: 90%;
+    padding: 20px;
     border: none;
 }
 
- .topnav button {
+/*Connecting to the search bar, it will help extend it and make it the correct size using the width and the padding*/
+
+button {
    background-color: #222;
    color: #c78c06;
    padding: 10px 30px;
    font-size: 30px;
 }
 
+/*Helps connect to the magnifiying glass in the html, and will help shape it using the padding and font-size to make it larger*/
+
+/* The Magnifiying glass is borrowed from https://emojicombos.com/magnifying-glass*/
 
 /*********************
 WELCOME TO THREE STAR MEDIA
 
 
-*Here is where everything will be added for the WELCOME section. The banner will be larger; the square is there for the transparent square that goes in front of the image. square H1 will make the font bigger and separated, with the banner button being added to help create the button.
+*Here is where everything will be added for the WELCOME section. The banner will be larger; the square is there for the transparent square that goes in front of the image. square H1 will make the font bigger and separated, with the banner button being added to help create the button, 
+in which display flex helps keep it all align, and the padding and border help it keeping it's shape. Unfortuntly, I everytime i try to shrink the box, all the text shrinks with it, which I am confused by.
 *********************/
 
 .banner {
@@ -105,11 +125,16 @@ WELCOME TO THREE STAR MEDIA
     padding: 300px;
 }
 
+/*With the cover and the padding, the banner will be able to fit in the section*/
+
 .square {
     background-color: rgba(0, 0, 0, 0.5);
     color: white;
+    justify-content: center;
     padding: 50px;
 }
+
+/*The square will be added in the middle of the image, and where it will be centered. The fonts for that section will also be changed*/
 
 .square h1 {
     font-size: 75px;
@@ -120,10 +145,10 @@ WELCOME TO THREE STAR MEDIA
 .banner button {
     display: flex;
     background-color: #c78c06;
-    gap: 10px;
+    gap: 1em;
     color:#222;
     border: none;
-    padding: 35px;
+    padding: 30px;
     font-size: 25px;
     align-items: center;
 }
@@ -192,9 +217,9 @@ h3 {
 }
 
 .Digital button {
-    Display: flex;
+    display: flex;
     background-color: #222;
-    gap: 10px;
+    gap: 1em;
     color: white;
     border: none;
     padding: 35px;
@@ -205,6 +230,8 @@ h3 {
 .Digital .triangle-right {
     border-left-color: white;
 }
+
+/*The triangle button was from https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right*/
 
 /*Marketing*/
 
@@ -229,7 +256,7 @@ h3 {
 .Marketing button {
     Display: flex;
     background-color: #222;
-    gap: 10px;
+    gap: 1em;
     color: white;
     border: none;
     padding: 35px;
@@ -241,6 +268,7 @@ h3 {
     border-left-color: white;
 }
 
+/*The triangle button was from https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right*/
 
 /*Video Production*/
 
@@ -263,9 +291,9 @@ h3 {
 }
 
 .Video button {
-    Display: flex;
+    display: flex;
     background-color: #222;
-    gap: 10px;
+    gap: 1em;
     color: white;
     border: none;
     padding: 35px;
@@ -276,6 +304,8 @@ h3 {
 .Video .triangle-right {
     border-left-color: white;
 }
+
+/*The triangle button was from https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right*/
 
 /*Web Development*/
 
@@ -298,9 +328,9 @@ h3 {
 }
 
 .Web button {
-    Display: flex;
+    display: flex;
     background-color: #222;
-    gap: 10px;
+    gap: 1em;
     color: white;
     border: none;
     padding: 35px;
@@ -311,6 +341,8 @@ h3 {
 .Web .triangle-right {
     border-left-color: white;
 }
+
+/*The triangle button was from https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right*/
 
 /*Print*/
 
@@ -333,9 +365,9 @@ h3 {
 }
 
 .Print button {
-    Display: flex;
+    display: flex;
     background-color: #222;
-    gap: 10px;
+    gap: 1em;
     color: white;
     border: none;
     padding: 35px;
@@ -347,12 +379,13 @@ h3 {
     border-left-color: white;
 }
 
+/*The triangle button was from https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right*/
+
 /**************************
           OUR VISION
 
           Similar to the banner almost, execept without the transparent square. Mainly all steps here are the same as the banner.
 ***************************/
-
 
 .Vision {
     background-image: url('../images/vision.jpg');
@@ -369,9 +402,9 @@ h3 {
 }
 
 .Vision button {
-   Display: flex;
+   display: flex;
    background-color: indigo;
-   gap: 10px;
+   gap: 1em;
    color: white;
    border: none;
    padding: 35px;
@@ -379,6 +412,7 @@ h3 {
    align-items: center;
 }
 
+/*The triangle button was from https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_shapes_triangle-right*/
 
 .Vision .triangle-right {
    border-left-color: white;
@@ -457,7 +491,7 @@ h4 {
     This is where the last part webpage will be done. The first section is in a way similar to the top of the page, only different methods were used.
 *********************/
 
-.wrapper input {
+input {
     width: 100%;
     height: 40px;
     padding: 1rem;
@@ -468,7 +502,7 @@ h4 {
 
 /* Help properly builds the foundation and length of the text box*/
 
-.wrapper textarea {
+textarea {
     width: 100%;
     height: 200px;
     padding: 15px;
@@ -483,7 +517,7 @@ button {
    display: flex;
    background-color:#222;
    color:#c78c06;
-   padding: 10px 20px;
+   padding: 10px 15px;
 }
 
 /* Helps properly create the button kinda similar to the magnifying glass*/
@@ -527,6 +561,7 @@ iframe {
 
 /******************
     COPYRIGHT
+    Helps with the copyright text be the proper colors.
 ******************/
 
 footer {
@@ -537,3 +572,32 @@ footer {
 a {
     color:#c78c06;
 }
+
+@media screen and (min-width: 760px) {
+   header .container {
+   display: flex;
+   align-items:baseline; 
+}
+
+ nav ul {
+   display: flex;
+   gap: 150px;
+}
+
+header img {
+    padding: 0;
+}
+}
+
+@media screen and (min-width: 760px) {
+ 
+}
+    
+}
+/***************
+When working on this project, a majority of the methods I used were basically followed from my mid-term. Mainly making sure every section of the page was seperated, making
+sure it looked accurate to the main site. Most of the methods I used were similar, specifically naming each target by name, and making sure that said css works for that section.
+The buttons I also had to make sure were looking the same as the ref. I thought at first we had to use cursior/pointer, but I think using the triangle-tool was much better. I will say there
+were a few small hiccups. I was confused on how to make the top font black only, and with some of the other buttons. Like I said, a lot of the methods were use in the same way as others, so it would make
+sense to use said method.
+***************/
