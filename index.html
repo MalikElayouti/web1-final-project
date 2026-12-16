@@ -50,11 +50,13 @@
     <!--About Me/This is where the first section of the web page will be. Added a main and a section-->
     <main>
         <section class="about">
-        <div>
-                 <img src="images/about-us.jpg" alt="ping pong table">
-                 <h2>About Us</h2> 
-                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est sequi ullam ratione quia molestias repellat possimus ex! Impedit dolores blanditiis quam atque sint suscipit delectus error corporis. Sapiente, vitae corrupti.</p>
-                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex qui molestiae velit tenetur tempore nostrum delectus aperiam laborum corporis placeat? Esse atque doloremque quis saepe alias vel voluptatem! Iste, deleniti.</p>
+        <div class="aboutcontainer">
+                 <img src="images/about-us.jpg" alt="ping pong table"> 
+                 <div>
+                    <h2>About Us</h2> 
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est sequi ullam ratione quia molestias repellat possimus ex! Impedit dolores blanditiis quam atque sint suscipit delectus error corporis. Sapiente, vitae corrupti.</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex qui molestiae velit tenetur tempore nostrum delectus aperiam laborum corporis placeat? Esse atque doloremque quis saepe alias vel voluptatem! Iste, deleniti.</p>
+                </div>
         </div>
     </section>
     <!--This will be where the 5 articles will be placed. This is for article 1/Digital Transformations. Added another section, a container, and an article. This will repeat 4 more times-->
@@ -62,7 +64,7 @@
     <section>
 
         <h2>Our Services</h2>
-     <div>
+     <div class="servicescontainer">
         <article class="Digital">
             <img src="images/digital.jpg" alt="Working computer">
             <h3>Digital Transformations</h3>
@@ -185,6 +187,12 @@
             <button type="submit">Send</button>
         </div>
 </form>
+            <!--Location/Embedding Map-->
+            <h3>Location</h3>
+            <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26608.302346302204!2d-75.79124450683595!3d45.34985314194463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e1!3m2!1sen!2sca!4v1796053959080!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>"
+            </section>
+        </main>
+
             <!--Hours of Operation-->
             <h3>Hours Of Operation</h3>
 
@@ -205,17 +213,12 @@
                         <td>Closed</td>
                     </tr>
                 </tbody>
-            </table>
-
-            <!--Location/Embedding Map-->
-            <h3>Location</h3>
-            <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26608.302346302204!2d-75.79124450683595!3d45.34985314194463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e1!3m2!1sen!2sca!4v1796053959080!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>"
-            </section>
-        </main>
+            </table>   
+            
             <!--Copyright-->
             <footer>
                 <p>© Copyright Three Star Media, 2020</p>
                 <p>All images are taken from <a href="https://unsplash.com/">Unsplash</a></p>
-            </footer>  
+            </footer>    
 </body>
 </html>

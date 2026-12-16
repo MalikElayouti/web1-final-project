@@ -142,6 +142,7 @@ in which display flex helps keep it all align, and the padding and border help i
     line-height: 1.2;
     margin-bottom: 20px;
 }
+
 .banner button {
     display: flex;
     background-color: #c78c06;
@@ -587,13 +588,55 @@ a {
 header img {
     padding: 0;
 }
+
+ 
+    .about {
+    display: flex;
+    width: 100%;
+    }
+
+    .about img {
+        width: 50%;
+    }
+
+    .about h2 {
+        display: flex;
+        align-items: center;
+    }
+
+    .aboutcontainer {
+        display: flex;
+    }
+
+ .servicescontainer {
+        display: grid;
+        grid-template-columns: repeat (5, 1fr);
+    }
+
+    .Digital {
+        grid-column: 3;
+        width: 100%;
+    }
+
+    .Digital img {
+        display: flex;
+        width: 100%;
+    }
+ 
+    .Marketing {
+        grid-column: 3;
+        width: 100%;
+    }
+
+    .Marketing img {
+        display: flex;
+        width: 100%;
+       
+    }
 }
 
-@media screen and (min-width: 760px) {
- 
-}
     
-}
+
 /***************
 When working on this project, a majority of the methods I used were basically followed from my mid-term. Mainly making sure every section of the page was seperated, making
 sure it looked accurate to the main site. Most of the methods I used were similar, specifically naming each target by name, and making sure that said css works for that section.
